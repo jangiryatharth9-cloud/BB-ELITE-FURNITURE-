@@ -1,1474 +1,798 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BB ELITE | Furniture | Interior | Doors</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BB ELITE | Solid wood doors and furniture, made together</title>
+<meta name="description" content="Solid wood interior doors and furniture made in the same family workshop, so every room in your home matches. Book a free consultation.">
+<meta name="theme-color" content="#15110d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BB ELITE | Solid wood doors and furniture, made together">
+<meta property="og:description" content="Solid wood interior doors and furniture from one family workshop. Book a free consultation.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FurnitureStore","name":"BB ELITE","description":"Solid wood interior doors and furniture made in one family workshop in India.","logo":"logo.png","areaServed":"IN"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+:root{
+  --ebony:#15110d;
+  --walnut:#211a13;
+  --teak:#3a2c1f;
+  --brass:#c8a25a;
+  --brass-deep:#9c7a3a;
+  --ivory:#f2eadb;
+  --dust:#a89b85;
+  --bark:#4a3a2a;
+  --display:"Bodoni Moda","Didot",Georgia,serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gutter:clamp(18px,5vw,64px);
+  --max:1180px;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ebony);color:var(--ivory);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.6vw,52px)}
+h3{font-size:22px}
+.lede{color:var(--dust);max-width:56ch;font-size:17px}
+.light{background:var(--ivory);color:var(--ebony)}
+.light .lede{color:var(--bark)}
+section{padding:clamp(64px,9vw,120px) 0}
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:2px;font:600 15px/1 var(--body);text-decoration:none;border:1px solid var(--brass);cursor:pointer;transition:background .2s,color .2s}
+.btn-gold{background:var(--brass);color:var(--ebony)}
+.btn-gold:hover{background:#d8b56f}
+.btn-line{background:transparent;color:var(--ivory)}
+.btn-line:hover{background:rgba(200,162,90,.14)}
+.light .btn-line{color:var(--ebony);border-color:var(--ebony)}
+.light .btn-line:hover{background:rgba(21,17,13,.07)}
+
+.bar{background:var(--brass);color:var(--ebony);text-align:center;font:500 14px/1.3 var(--body);padding:9px var(--gutter)}
+.bar a{font-weight:600}
+header{position:sticky;top:0;z-index:20;background:rgba(21,17,13,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--teak)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:500 24px/1 var(--display);letter-spacing:.14em;text-decoration:none;color:var(--brass)}
+.links{display:flex;gap:30px;list-style:none}
+.links a{text-decoration:none;font-size:15px;color:var(--ivory);opacity:.86}
+.links a:hover{opacity:1;color:var(--brass)}
+.nav .btn{min-height:42px;padding:0 20px}
+.menu{display:none;background:none;border:1px solid var(--teak);color:var(--ivory);min-height:42px;padding:0 16px;font:500 14px var(--body);cursor:pointer}
+
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(56px,8vw,110px);background:
+  radial-gradient(900px 500px at 82% 40%,rgba(200,162,90,.16),transparent 70%),var(--ebony)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,78px);margin-bottom:22px}
+.hero .lede{margin-bottom:34px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-note{margin-top:26px;color:var(--dust);font-size:14px}
+
+.stage{position:relative;width:min(100%,340px);aspect-ratio:34/52;margin:0 auto;perspective:1400px}
+.frame{position:absolute;inset:0;border:11px solid #2b1e13;outline:1px solid var(--brass);outline-offset:3px;background:#0d0a07;overflow:hidden}
+.room{position:absolute;inset:0;display:grid;place-items:end center;background:
+  radial-gradient(70% 60% at 50% 70%,rgba(255,196,110,.55),rgba(200,140,60,.18) 55%,transparent 80%),#1c140c}
+.room svg{width:78%;margin-bottom:9%;opacity:.95}
+.leaf{position:absolute;inset:0;transform-origin:left center;transform:rotateY(-64deg);background:
+  repeating-linear-gradient(91deg,#5b3920 0 2px,#66411f 2px 6px,#4f321b 6px 11px,#613d22 11px 14px);
+  border:1px solid #2b1e13;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04),14px 0 40px rgba(0,0,0,.55);
+  display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1.3fr 1fr;gap:12px;padding:16px;
+  animation:swing 2.6s cubic-bezier(.3,.7,.2,1) .5s backwards}
+.leaf i{display:block;border:1px solid rgba(0,0,0,.45);box-shadow:inset 3px 3px 9px rgba(0,0,0,.5),inset -2px -2px 5px rgba(255,200,140,.12)}
+.leaf i:nth-child(3){grid-column:1/3}
+.leaf::after{content:"";position:absolute;right:11px;top:50%;width:7px;height:62px;margin-top:-31px;background:linear-gradient(90deg,#8a6a2c,var(--brass),#8a6a2c);border-radius:4px;box-shadow:0 0 6px rgba(0,0,0,.6)}
+@keyframes swing{from{transform:rotateY.stage-cap{text-align:center;color:var(--dust);font-size:13px;margin-top:20px}
+
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.offers{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(21,17,13,.18);border:1px solid rgba(21,17,13,.18)}
+.offer{background:var(--ivory);padding:30px 24px 34px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:background .2s}
+.offer:hover{background:#eadfca}
+.offer p{color:var(--bark);font-size:15px}
+.offer.feature{background:var(--ebony);color:var(--ivory)}
+.offer.feature:hover{background:var(--walnut)}
+.offer.feature p{color:var(--dust)}
+.offer.feature h3{color:var(--brass)}
+.tag{font:600 12px/1 var(--body);color:var(--brass-deep);margin-bottom:4px}
+.offer.feature .tag{color:var(--brass)}
+
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{position:relative;aspect-ratio:4/3.3;background:var(--walnut);border:1px solid var(--teak);overflow:hidden;display:flex;align-items:flex-end;text-decoration:none}
+.tile::before{content:"";position:absolute;inset:0;background:var(--img,none) center/cover;opacity:.9}
+.tile svg{position:absolute;left:50%;top:44%;width:46%;transform:translate(-50%,-50%);stroke:var(--brass);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tile span{position:relative;width:100%;padding:44px 20px 18px;background:linear-gradient(transparent,rgba(21,17,13,.92));font:500 20px var(--display)}
+.tile:hover{border-color:var(--brass)}
+
+.est{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.card{background:var(--ebony);color:var(--ivory);padding:clamp(22px,3vw,36px)}
+label{display:block;font:500 14px var(--body);margin:0 0 6px;color:var(--dust)}
+.light label{color:var(--bark)}
+select,input,textarea{width:100%;min-height:48px;padding:0 14px;background:var(--walnut);color:var(--ivory);border:1px solid var(--teak);border-radius:2px;font:400 16px var(--body)}
+textarea{padding:12px 14px;min-height:96px;resize:vertical}
+.field{margin-bottom:18px}
+.out{border-top:1px solid var(--teak);margin-top:8px;padding-top:20px}
+.out small{display:block;color:var(--dust);font-size:13px}
+.price{font:500 clamp(28px,4.4vw,40px)/1.15 var(--display);color:var(--brass);margin:6px 0 10px}
+
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.points{list-style:none;display:grid;gap:22px}
+.points li{padding-left:22px;border-left:2px solid var(--brass)}
+.points b{display:block;font:500 20px var(--display);margin-bottom:2px}
+.points span{color:var(--dust);font-size:15px}
+.grain{aspect-ratio:1/1;background:
+  linear-gradient(180deg,rgba(21,17,13,.0),rgba(21,17,13,.55)),
+  repeating-linear-gradient(88deg,#5b3920 0 3px,#6a431f 3px 9px,#4c301a 9px 13px,#613d22 13px 20px);
+  border:1px solid var(--teak);display:flex;align-items:flex-end;padding:22px;font:italic 400 clamp(22px,3vw,32px)/1.2 var(--display);color:var(--ivory)}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:1px solid rgba(21,17,13,.3);padding-top:18px}
+.steps li::before{content:counter(s);display:block;font:500 40px/1 var(--display);color:var(--brass-deep);margin-bottom:12px}
+.steps p{color:var(--bark);font-size:15px;margin-top:6px}
+
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.review{background:var(--walnut);border:1px solid var(--teak);padding:26px}
+.review p{font:400 20px/1.4 var(--display);margin-bottom:16px}
+.review small{color:var(--dust)}
+
+.faq{max-width:780px}
+details{border-bottom:1px solid rgba(21,17,13,.25);padding:20px 0}
+summary{cursor:pointer;font:500 20px var(--display);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brass-deep);font:400 26px/1 var(--body)}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--bark);max-width:62ch}
+
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px)}
+.contact ul{list-style:none;margin-top:28px;display:grid;gap:10px;color:var(--dust)}
+.contact ul a{color:var(--ivory)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{width:100%}
+
+footer{border-top:1px solid var(--teak);padding:40px 0;color:var(--dust);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+
+@media (max-width:900px){
+  .links,.nav>.btn{display:none}
+  .menu{display:inline-block}
+  .links.open{display:flex;flex-direction:column;gap:0;position:absolute;top:68px;left:0;right:0;background:var(--ebony);border-bottom:1px solid var(--teak);padding:8px var(--gutter) 16px}
+  .links.open a{display:block;padding:14px 0;border-bottom:1px solid var(--teak)}
+  .hero-grid,.est,.shop,.contact{grid-template-columns:1fr}
+  .offers,.steps{grid-template-columns:1fr 1fr}
+  .tiles,.reviews{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .offers,.steps,.tiles,.reviews,.two{grid-template-columns:1fr}
+  .stage{width:min(78%,300px)}
 }
 
-html{
-scroll-behavior:smooth;
+.strip{background:var(--walnut);border-top:1px solid var(--teak);border-bottom:1px solid var(--teak);padding:0}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.strip li{padding:26px 22px;border-left:1px solid var(--teak);font-size:15px;color:var(--dust)}
+.strip li:first-child{border-left:0}
+.strip b{display:block;font:500 19px.fin{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:center}
+.scene{--wood:#b07a43;background:#ece3d2;border:1px solid rgba(21,17,13,.18)}
+.scene svg{width:100%;height:auto}
+.scene .w{fill:var(--wood);transition:fill .35s}
+.scene .wd{fill:none;stroke:color-mix(in srgb,var(--wood) 55%,#000);stroke-width:2;transition:stroke .35s}
+.swatches{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 18px}
+.sw{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px 0 8px;background:transparent;border:1px solid rgba(21,17,13,.25);border-radius:40px;cursor:pointer;font:500 15px var(--body);color:var(--ebony)}
+.sw i{width:30px;height:30px;border-radius:50%;background:var(--c);border:1px solid rgba(0,0,0,.25)}
+.sw[aria-pressed="true"]{border-color:var(--ebony);background:rgba(21,17,13,.06)}
+.fin-name{font:500 26px var(--display);margin-bottom:6px}
+
+.styles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.style{background:var(--walnut);border:1px solid var(--teak);padding:26px 20px 22px;text-align:center;text-decoration:none;transition:border-color .2s}
+.style:hover{border-color:var(--brass)}
+.style svg{width:min(100%,110px);margin:0 auto 18px}
+.style .dw{fill:#7a4d28}
+.style .dl{fill:none;stroke:#3a2410;stroke-width:2.2}
+.style h3{font-size:20px;margin-bottom:4px}
+.style p{color:var(--dust);font-size:14px}
+
+.proj{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.proj figure{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--walnut)}
+.proj img{width:100%;height:100%;object-fit:cover}
+.proj figcaption{position:absolute;left:0;right:0;bottom:0;padding:36px 18px 14px;background:linear-gradient(transparent,rgba(21,17,13,.92));font:500 18px var(--display)}
+
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pkg{background:var(--ebony);color:var(--ivory);padding:32px 28px;display:flex;flex-direction:column;gap:14px}
+.pkg.pop{outline:1px solid var(--brass);outline-offset:-1px}
+.pkg h3{font-size:30px}
+.pkg .from{color:var(--dust);font-size:14px}
+.pkg .amt{font:500 clamp(34px,5vw,46px)/1.05 var(--display);color:var(--brass)}
+.pkg ul{list-style:none;display:grid;gap:8px;color:var(--dust);font-size:15px;margin:4px 0 12px}
+.pkg li{padding-left:20px;position:relative}
+.pkg li::before{content:"";position:absolute;left:0;top:.8em;width:10px;height:1px;background:var(--brass)}
+.pkg .btn{margin-top:auto}
+.note{color:var(--bark);font-size:14px;margin-top:22px;max-width:70ch}
+.tile.has-img svg{display:none}
+.light .card label{color:var(--dust)}
+.est-wrap{margin-top:64px}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;background:var(--ebony);color:var(--ivory);border:1px solid var(--brass);border-radius:40px;text-decoration:none;font:600 15px var(--body);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.fab:hover{background:var(--walnut)}
+.fab svg{width:20px;height:20px;fill:var(--brass)}
+
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+.fgrid h4{font:600 14px var(--body);color:var(--ivory);margin-bottom:12px}
+.fgrid ul{list-style:none;display:grid;gap:8px}
+.fgrid a{text-decoration:none;color:var(--dust)}
+.fgrid a:hover{color:var(--brass)}
+.fgrid p{max-width:34ch;margin-top:10px}
+.fbase{border-top:1px solid var(--teak);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .strip ul{grid-template-columns:1fr 1fr}
+  .strip li:nth-child(3){border-left:0}
+  .strip li:nth-child(n+3){border-top:1px solid var(--teak)}
+  .fin{grid-template-columns:1fr}
+  .styles{grid-template-columns:1fr 1fr}
+  .proj{grid-template-columns:1fr 1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .pk{grid-template-columns:1fr}
 }
-
-body{
-background:#f7f7f7;
-color:#111;
-overflow-x:hidden;
+@media (max-width:560px){
+  .strip ul,.styles,.proj,.fgrid{grid-template-columns:1fr}
+  .strip li{border-left:0;border-top:1px solid var(--teak)}
+  .strip li:first-child{border-top:0}
+  .fab span{display:none}.fab{padding:0 16px}
+         }/* light header so the logo's white background blends in */
+header{background:rgba(251,249,244,.97);border-bottom:1px solid #e3d8c3}
+header .nav{height:76px}
+header .logo{color:var(--brass-deep);display:flex;align-items:center}
+header .logo img{height:76px;width:auto;mix-blend-mode:multiply}
+header .links a{color:var(--ebony)}
+header .links a:hover{color:var(--brass-deep)}
+header .menu{color:var(--ebony);border-color:#cdbfa5}
+@media (max-width:900px){
+  header .links.open{background:#fbf9f4;top:76px;border-bottom:1px solid #e3d8c3}
+  header .links.open a{border-bottom:1px solid #e3d8c3}
 }
-
-.container{
-width:92%;
-max-width:1400px;
-margin:auto;
+@media (prefers-reduced-motion:reduce){
+  .leaf{animation:none}
+  html{scroll-behavior:auto}
 }
-
-/* NAVBAR */
-
-.navbar{
-background:#000;
-padding:15px 0;
-position:sticky;
-top:0;
-z-index:999;
-box-shadow:0 5px 20px rgba(0,0,0,.15);
-}
-
-.nav-content{
-display:flex;
-justify-content:space-between;
-align-items:center;
-}
-
-.logo img{
-height:65px;
-}
-
-.nav-links{
-display:flex;
-gap:25px;
-}
-
-.nav-links a{
-text-decoration:none;
-color:white;
-font-weight:500;
-transition:.3s;
-}
-
-.nav-links a:hover{
-color:#D4AF37;
-}
-
-.estimate-btn{
-background:#D4AF37;
-color:white;
-padding:14px 24px;
-border-radius:8px;
-text-decoration:none;
-font-weight:600;
-}
-
-/* HERO */
-
-.hero{
-background:#000;
-padding:50px 0;
-}
-
-.hero-grid{
-display:grid;
-grid-template-columns:1fr 1.2fr;
-align-items:center;
-gap:30px;
-}
-
-.badge{
-display:inline-block;
-border:2px solid #D4AF37;
-color:#D4AF37;
-padding:12px 22px;
-border-radius:50px;
-font-weight:600;
-margin-bottom:25px;
-}
-
-.hero h1{
-font-size:70px;
-line-height:1.05;
-font-weight:800;
-color:white;
-margin-bottom:25px;
-}
-
-.gold{
-color:#D4AF37;
-}
-
-.hero p{
-color:#d8d8d8;
-font-size:20px;
-line-height:1.7;
-margin-bottom:30px;
-}
-
-.hero-features{
-display:flex;
-gap:15px;
-flex-wrap:wrap;
-margin-bottom:30px;
-}
-
-.feature{
-background:#111;
-border:1px solid #222;
-padding:15px;
-border-radius:10px;
-color:white;
-}
-
-.hero-btns{
-display:flex;
-gap:15px;
-flex-wrap:wrap;
-}
-
-.btn-gold{
-background:#D4AF37;
-padding:15px 25px;
-border-radius:8px;
-color:white;
-text-decoration:none;
-font-weight:600;
-}
-
-.btn-outline{
-border:2px solid #D4AF37;
-padding:15px 25px;
-border-radius:8px;
-color:#D4AF37;
-text-decoration:none;
-font-weight:600;
-}
-
-.hero-image img{
-width:100%;
-height:650px;
-object-fit:cover;
-border-radius:15px;
-}
-
-/* STATS */
-
-.stats{
-margin-top:-30px;
-padding-bottom:50px;
-}
-
-.stats-box{
-background:white;
-border-radius:15px;
-padding:25px;
-box-shadow:0 10px 25px rgba(0,0,0,.08);
-
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:20px;
-}
-
-.stat{
-text-align:center;
-}
-
-.stat h2{
-font-size:40px;
-color:#D4AF37;
-}
-
-.stat p{
-margin-top:8px;
-font-weight:600;
-color:#555;
-}
-
-/* MOBILE */
-
-@media(max-width:900px){
-
-.nav-links{
-display:none;
-}
-
-.hero-grid{
-grid-template-columns:1fr;
-}
-
-.hero h1{
-font-size:48px;
-}
-
-.hero-image img{
-height:350px;
-}
-
-.stats-box{
-grid-template-columns:1fr 1fr;
-}
-
-}
-
 </style>
 </head>
-
 <body>
 
-<!-- NAVBAR -->
+<div class="bar">Festive season offer on matched door and furniture sets. <a href="#contact">Book a free consultation</a></div>
 
-<nav class="navbar">
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="BB ELITE home"><img src="logo.png" alt="BB ELITE" onerror="this.replaceWith(document.createTextNode('BB ELITE'))"></a>
+    <ul class="links" id="links">
+      <li><a href="#offerings">What we make</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#finishes">Finishes</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#workshop">Our workshop</a></li>
+    </ul>
+    <a class="btn btn-gold" href="#contact">Free consultation</a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  </div>
+</header>
 
-<div class="container nav-content">
-
-<div class="logo">
-
-<img src="logo.png" alt="BB ELITE">
-
-</div>
-
-<div class="nav-links">
-
-<a href="#">Home</a>
-<a href="#">About</a>
-<a href="#">Furniture</a>
-<a href="#">Doors</a>
-<a href="#">Interior</a>
-<a href="#">Projects</a>
-<a href="#">Contact</a>
-
-</div>
-
-<a href="#estimate" class="estimate-btn">
-Get Free Estimate
-</a>
-
-</div>
-
-</nav>
+<main id="top">
 
 <!-- HERO -->
-
 <section class="hero">
-
-<div class="container hero-grid">
-
-<div>
-
-<div class="badge">
-DIRECT MANUFACTURER
-</div>
-
-<h1>
-
-Luxury <span class="gold">Furniture</span>,
-Premium <span class="gold">Doors</span>
-& Custom <span class="gold">Interiors</span>
-
-</h1>
-
-<p>
-
-Transform your space with custom furniture,
-designer doors, modular kitchens,
-wardrobes and complete interior solutions.
-
-Direct from Manufacturer.
-Best Quality.
-Factory Direct Pricing.
-
-</p>
-
-<div class="hero-features">
-
-<div class="feature">✅ Free Site Visit</div>
-
-<div class="feature">✅ Free Design Consultation</div>
-
-<div class="feature">✅ Free Cost Estimate</div>
-
-</div>
-
-<div class="hero-btns">
-
-<a href="#estimate" class="btn-gold">
-Get Free Estimate
-</a>
-
-<a href="tel:8209142748" class="btn-outline">
-Call Now
-</a>
-
-</div>
-
-</div>
-
-<div class="hero-image">
-
-<img src="hero.jpg" alt="Luxury Interior">
-
-</div>
-
-</div>
-
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Doors and furniture cut from the same wood.</h1>
+      <p class="lede">Solid wood interior doors and furniture, made together in our family workshop, so the door to your bedroom matches the bed inside it.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="#contact">Book a free consultation</a>
+        <a class="btn btn-line" href="#packages">See home packages</a>
+      </div>
+      <p class="hero-note">Made in India. Finished by hand. Fitted by our team.</p>
+    </div>
+    <div>
+      <div class="stage" aria-hidden="true">
+        <div class="frame">
+          <div class="room">
+            <svg viewBox="0 0 240 150" fill="none" stroke="#c8a25a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M120 0v26"/><path d="M96 46c0-12 11-20 24-20s24 8 24 20z"/>
+              <rect x="40" y="86" width="160" height="12"/>
+              <path d="M52 98v44M188 98v44"/>
+              <path d="M62 86V70h22v16M156 86V70h22v16"/>
+              <path d="M24 142h192" stroke-opacity=".5"/>
+            </svg>
+          </div>
+          <div class="leaf"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <p class="stage-cap">The door opens onto a table made in the same workshop.</p>
+    </div>
+  </div>
 </section>
 
-<!-- STATS -->
-
-<section class="stats">
-
-<div class="container">
-
-<div class="stats-box">
-
-<div class="stat">
-<h2>1000+</h2>
-<p>Projects Completed</p>
+<!-- TRUST STRIP -->
+<div class="strip">
+  <div class="wrap">
+    <ul>
+      <li><b>Solid wood</b>Real timber in every piece</li>
+      <li><b>Made together</b>Doors and furniture, one workshop</li>
+      <li><b>Made to measure</b>Sized to your frames and rooms</li>
+      <li><b>Delivered and fitted</b>By the team that made it</li>
+    </ul>
+  </div>
 </div>
 
-<div class="stat">
-<h2>100+</h2>
-<p>Happy Clients</p>
-</div>
+<!-- OFFERINGS -->
+<section class="light" id="offerings">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>One workshop for every room</h2>
+      </div>
+      <p class="lede">Choose a single piece or a whole home. Everything is made in solid wood and finished to match.</p>
+    </div>
+    <div class="offers">
+      <a class="offer feature" href="#contact">
+        <span class="tag">Our speciality</span>
+        <h3>Matched sets</h3>
+        <p>Interior doors and furniture in the same wood, stain and polish, for a home that looks planned.</p>
+      </a>
+      <a class="offer" href="#contact">
+        <span class="tag">Doors</span>
+        <h3>Interior doors</h3>
+        <p>Solid wood doors for bedrooms, bathrooms and studies, made to your frame size.</p>
+      </a>
+      <a class="offer" href="#contact">
+        <span class="tag">Furniture</span>
+        <h3>Solid wood furniture</h3>
+        <p>Beds, dining sets, wardrobes and storage, built to last through generations.</p>
+      </a>
+      <a class="offer" href="#contact">
+        <span class="tag">Made to order</span>
+        <h3>Custom pieces</h3>
+        <p>Bring a sketch or a photo. We will tell you what it takes and what it costs.</p>
+      </a>
+    </div>
+  </div>
+</section><!-- COLLECTIONS -->
+<section id="collections">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Browse by piece</h2>
+      <a class="btn btn-line" href="#contact">Ask for the full catalogue</a>
+    </div>
+    <div class="tiles">
+      <a class="tile" href="#contact">
+        <svg viewBox="0 0 80 110"><rect x="10" y="4" width="60" height="102"/><rect x="20" y="14" width="18" height="34"/><rect x="42" y="14" width="18" height="34"/><rect x="20" y="56" width="40" height="42"/><circle cx="62" cy="60" r="2.5"/></svg>
+        <span>Interior doors</span>
+      </a>
+      <a class="tile" href="#contact">
+        <svg viewBox="0 0 120 90"><rect x="14" y="30" width="92" height="30" rx="2"/><path d="M14 18v62M106 18v62M14 60h92M14 74h92"/><rect x="24" y="36" width="30" height="16"/><rect x="66" y="36" width="30" height="16"/></svg>
+        <span>Beds</span>
+      </a>
+      <a class="tile" href="#contact">
+        <svg viewBox="0 0 120 90"><rect x="16" y="26" width="88" height="10" rx="2"/><path d="M26 36v42M94 36v42M16 18h0"/><path d="M8 58h14v20H8zM98 58h14v20H98z" stroke-opacity=".6"/></svg>
+        <span>Dining sets</span>
+      </a>
+      <a class="tile" href="#contact">
+        <svg viewBox="0 0 100 110"><rect x="8" y="6" width="84" height="98"/><path d="M50 6v98"/><circle cx="44" cy="56" r="2.5"/><circle cx="56" cy="56" r="2.5"/><path d="M8 88h84"/></svg>
+        <span>Wardrobes</span>
+      </a>
+      <a class="tile" href="#contact">
+        <svg viewBox="0 0 130 80"><rect x="8" y="14" width="114" height="46"/><path d="M8 34h114M46 34v26M84 34v26"/><path d="M18 60v14M112 60v14"/></svg>
+        <span>TV and storage units</span>
+      </a>
+      <a class="tile" href="#contact">
+        <svg viewBox="0 0 100 100"><path d="M26 10h48v38H26z"/><path d="M20 48h60v14H20z"/><path d="M28 62v30M72 62v30"/></svg>
+        <span>Chairs and study</span>
+      </a>
+    </div>
+  </div>
+</section>
 
-<div class="stat">
-<h2>100+</h2>
-<p>Years Combined Experience</p>
-</div>
+<!-- FINISH VISUALIZER -->
+<section class="light" id="finishes">
+  <div class="wrap fin">
+    <div>
+      <h2>Pick one finish for the whole room</h2>
+      <p class="lede" style="margin-top:18px">Choose a finish and watch the door and the furniture change together. This is what a matched set looks like in your home.</p>
+      <div class="swatches" id="swatches" role="group" aria-label="Wood finish"></div>
+      <div class="fin-name" id="fin-name"></div>
+      <p class="lede" id="fin-desc" style="font-size:15px;margin-bottom:22px"></p>
+      <a class="btn btn-gold" id="fin-cta" href="#contact">Ask for this finish</a>
+    </div>
+    <div class="scene" id="scene" role="img" aria-label="A door, a bed and a bedside table shown in the same wood finish">
+      <svg viewBox="0 0 620 330" aria-hidden="true">
+        <rect width="620" height="330" fill="#ece3d2"/>
+        <rect y="288" width="620" height="42" fill="#d8cbb3"/>
+        <rect x="36" y="30" width="156" height="262" fill="#1b130c"/>
+        <rect class="w" x="45" y="39" width="138" height="250"/>
+        <rect class="wd" x="60" y="56" width="50" height="92"/><rect class="wd" x="118" y="56" width="50" height="92"/>
+        <rect class="wd" x="60" y="162" width="108" height="112"/>
+        <circle cx="168" cy="166" r="5" fill="#c8a25a"/>
+        <rect class="w" x="238" y="112" width="262" height="120" rx="4"/>
+        <rect class="wd" x="254" y="126" width="104" height="92"/><rect class="wd" x="378" y="126" width="104" height="92"/>
+        <rect x="246" y="206" width="246" height="52" rx="9" fill="#f6f0e4"/>
+        <rect x="262" y="190" width="92" height="30" rx="10" fill="#fffaf0"/><rect x="382" y="190" width="92" height="30" rx="10" fill="#fffaf0"/>
+        <rect class="w" x="238" y="252" width="262" height="26"/>
+        <rect class="w" x="246" y="278" width="14" height="14"/><rect class="w" x="478" y="278" width="14" height="14"/>
+        <rect class="w" x="518" y="218" width="74" height="60" rx="3"/>
+        <rect class="wd" x="528" y="228" width="54" height="16"/><rect class="wd" x="528" y="252" width="54" height="16"/>
+        <rect class="w" x="524" y="278" width="10" height="14"/><rect class="w" x="576" y="278" width="10" height="14"/>
+      </svg>
+    </div>
+  </div>
+</section>
 
-<div class="stat">
-<h2>24/7</h2>
-<p>Serving Across Rajasthan</p>
-</div>
-
-</div>
-
-</div>
-
+<!-- DOOR STYLES -->
+<section id="doors">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Door styles</h2>
+      <p class="lede">Four classic styles to start from. Every door is made to your frame size, in the wood and finish you choose.</p>
+    </div>
+    <div class="styles">
+      <a class="style" href="#contact" data-style="Flush door">
+        <svg viewBox="0 0 100 190" aria-hidden="true"><rect width="100" height="190" fill="#1b130c"/><rect class="dw" x="7" y="7" width="86" height="183"/><path class="dl" d="M7 70h86M7 110h86"/><circle cx="82" cy="100" r="3" fill="#c8a25a"/></svg>
+        <h3>Flush</h3><p>Clean and flat. Suits modern rooms.</p>
+      </a>
+      <a class="style" href="#contact" data-style="Two-panel door">
+        <svg viewBox="0 0 100 190" aria-hidden="true"><rect width="100" height="190" fill="#1b130c"/><rect class="dw" x="7" y="7" width="86" height="183"/><rect class="dl" x="20" y="24" width="60" height="62"/><rect class="dl" x="20" y="102" width="60" height="68"/><circle cx="82" cy="100" r="3" fill="#c8a25a"/></svg>
+        <h3>Two panel</h3><p>A simple raised look that fits any home.</p>
+      </a>
+      <a class="style" href="#contact" data-style="Four-panel door">
+        <svg viewBox="0 0 100 190" aria-hidden="true"><rect width="100" height="190" fill="#1b130c"/><rect class="dw" x="7" y="7" width="86" height="183"/><rect class="dl" x="18" y="22" width="30" height="50"/><rect class="dl" x="52" y="22" width="30" height="50"/><rect class="dl" x="18" y="86" width="30" height="84"/><rect class="dl" x="52" y="86" width="30" height="84"/><circle cx="86" cy="100" r="3" fill="#c8a25a"/></svg>
+        <h3>Four panel</h3><p>The traditional look, in solid timber.</p>
+      </a>
+      <a class="style" href="#contact" data-style="Louvre door">
+        <svg viewBox="0 0 100 190" aria-hidden="true"><rect width="100" height="190" fill="#1b130c"/><rect class="dw" x="7" y="7" width="86" height="183"/><path class="dl" d="M20 30h60M20 42h60M20 54h60M20 66h60M20 78h60M20 90h60"/><rect class="dl" x="20" y="108" width="60" height="62"/><circle cx="82" cy="104" r="3" fill="#c8a25a"/></svg>
+        <h3>Louvre</h3><p>Slatted top for light and airflow.</p>
+      </a>
+    </div>
+  </div>
          </section>
-  <!-- ===================================== -->
-<!-- PART 2 : EXPERTISE + FACTORY + PROJECTS -->
-<!-- Paste Below Part 1 -->
-<!-- ===================================== -->
+               <!-- HOME PACKAGES -->
+<section class="light" id="packages">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Home packages</h2>
+      <p class="lede">Doors and furniture for your whole home, in the same wood and finish. Prices start at the amounts below.</p>
+    </div>
+    <div class="pk">
+      <div class="pkg">
+        <h3>2 BHK</h3>
+        <div><div class="from">Starting at</div><div class="amt">₹4 lakh</div></div>
+        <ul><li>Interior doors made to your frames</li><li>Solid wood furniture for your rooms</li><li>Same wood and finish in every room</li><li>Delivery and fitting</li></ul>
+        <a class="btn btn-gold" href="#contact" data-pack="2 BHK">Get a 2 BHK quote</a>
+      </div>
+      <div class="pkg pop">
+        <h3>3 BHK</h3>
+        <div><div class="from">Starting at</div><div class="amt">₹6 lakh</div></div>
+        <ul><li>Interior doors made to your frames</li><li>Solid wood furniture for your rooms</li><li>Same wood and finish in every room</li><li>Delivery and fitting</li></ul>
+        <a class="btn btn-gold" href="#contact" data-pack="3 BHK">Get a 3 BHK quote</a>
+      </div>
+      <div class="pkg">
+        <h3>4 BHK</h3>
+        <div><div class="from">Starting at</div><div class="amt">₹8 lakh</div></div>
+        <ul><li>Interior doors made to your frames</li><li>Solid wood furniture for your rooms</li><li>Same wood and finish in every room</li><li>Delivery and fitting</li></ul>
+        <a class="btn btn-gold" href="#contact" data-pack="4 BHK">Get a 4 BHK quote</a>
+      </div>
+    </div>
+    <p class="note">These are starting prices. The final price depends on the number of rooms, the wood and the finish. For a single door, a kitchen or one piece of furniture, send us a message and we will quote it.</p>
 
-<!-- OUR EXPERTISE -->
-
-<section class="expertise">
-
-<style>
-
-.expertise{
-padding:80px 0;
-}
-
-.section-title{
-text-align:center;
-font-size:42px;
-font-weight:700;
-margin-bottom:50px;
-}
-
-.section-title span{
-color:#D4AF37;
-}
-
-.expertise-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:25px;
-}
-
-.expertise-card{
-background:white;
-border-radius:15px;
-overflow:hidden;
-box-shadow:0 10px 25px rgba(0,0,0,.08);
-transition:.3s;
-}
-
-.expertise-card:hover{
-transform:translateY(-8px);
-}
-
-.expertise-card img{
-width:100%;
-height:280px;
-object-fit:cover;
-}
-
-.expertise-content{
-padding:25px;
-text-align:center;
-}
-
-.expertise-content h3{
-font-size:28px;
-margin-bottom:10px;
-}
-
-.expertise-content p{
-color:#666;
-margin-bottom:20px;
-}
-
-.expertise-btn{
-display:inline-block;
-background:#D4AF37;
-color:white;
-padding:12px 22px;
-text-decoration:none;
-border-radius:8px;
-font-weight:600;
-}
-
-@media(max-width:900px){
-
-.expertise-grid{
-grid-template-columns:1fr;
-}
-
-}
-
-</style>
-
-<div class="container">
-
-<h2 class="section-title">
-Our <span>Expertise</span>
-</h2>
-
-<div class="expertise-grid">
-
-<!-- Furniture -->
-
-<div class="expertise-card">
-
-<img src="furniture.jpg" alt="Furniture">
-
-<div class="expertise-content">
-
-<h3>Furniture</h3>
-
-<p>
-Custom furniture for bedrooms,
-living rooms, offices and commercial spaces.
-</p>
-
-<a href="#" class="expertise-btn">
-View Collection
-</a>
-
-</div>
-
-</div>
-
-<!-- Doors -->
-
-<div class="expertise-card">
-
-<img src="doors.jpg" alt="Doors">
-
-<div class="expertise-content">
-
-<h3>Doors</h3>
-
-<p>
-Premium wooden doors,
-designer doors and customized entrance doors.
-</p>
-
-<a href="#" class="expertise-btn">
-View Collection
-</a>
-
-</div>
-
-</div>
-
-<!-- Interior -->
-
-<div class="expertise-card">
-
-<img src="interior.jpg" alt="Interior">
-
-<div class="expertise-content">
-
-<h3>Interior</h3>
-
-<p>
-Modular kitchens, wardrobes,
-bedroom and complete home interiors.
-</p>
-
-<a href="#" class="expertise-btn">
-View Collection
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
+    <div class="est est-wrap" id="estimate">
+      <div>
+        <h3 style="font-size:clamp(26px,3.4vw,38px)">Check your starting price</h3>
+        <p class="lede" style="margin-top:14px;font-size:16px">Pick your home size, wood and finish. You see the starting price, and your choices go to us on WhatsApp.</p>
+      </div>
+      <div class="card" role="group" aria-label="Price estimator">
+        <div class="field"><label for="e-home">Home size</label><select id="e-home"></select></div>
+        <div class="field"><label for="e-wood">Wood</label><select id="e-wood"></select></div>
+        <div class="field"><label for="e-fin">Finish</label><select id="e-fin"></select></div>
+        <div class="out" aria-live="polite">
+          <small>Starting at</small>
+          <div class="price" id="e-price"></div>
+          <small>Final price depends on rooms, wood and finish.</small>
+        </div>
+        <a class="btn btn-gold" id="e-cta" style="margin-top:20px;width:100%" href="#contact" target="_blank" rel="noopener">Send my choices on WhatsApp</a>
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- FACTORY SECTION -->
-
-<section class="factory">
-
-<style>
-
-.factory{
-background:#000;
-color:white;
-padding:80px 0;
-}
-
-.factory-grid{
-display:grid;
-grid-template-columns:1.1fr 1fr;
-gap:40px;
-align-items:center;
-}
-
-.factory-image img{
-width:100%;
-height:450px;
-object-fit:cover;
-border-radius:15px;
-}
-
-.factory-tag{
-color:#D4AF37;
-font-weight:700;
-margin-bottom:15px;
-}
-
-.factory-text h2{
-font-size:48px;
-margin-bottom:20px;
-}
-
-.factory-text p{
-color:#d0d0d0;
-line-height:1.8;
-margin-bottom:30px;
-}
-
-.factory-features{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:15px;
-}
-
-.factory-feature{
-background:#111;
-padding:18px;
-border-radius:10px;
-border:1px solid #222;
-}
-
-@media(max-width:900px){
-
-.factory-grid{
-grid-template-columns:1fr;
-}
-
-.factory-text h2{
-font-size:34px;
-}
-
-.factory-features{
-grid-template-columns:1fr;
-}
-
-}
-
-</style>
-
-<div class="container">
-
-<div class="factory-grid">
-
-<div class="factory-image">
-
-<img src="factory.jpg" alt="Factory">
-
-</div>
-
-<div class="factory-text">
-
-<div class="factory-tag">
-WE MANUFACTURE
-</div>
-
-<h2>
-Furniture & Doors
-Directly From Our Factory
-</h2>
-
-<p>
-
-At BB ELITE, we manufacture premium furniture,
-custom doors and interior products directly in-house.
-
-This means:
-
-✔ Better Quality
-
-✔ Factory Direct Pricing
-
-✔ Complete Customization
-
-✔ No Middlemen
-
-✔ Faster Delivery
-
-</p>
-
-<div class="factory-features">
-
-<div class="factory-feature">
-🏭 Direct Manufacturer
-</div>
-
-<div class="factory-feature">
-💰 Factory Direct Pricing
-</div>
-
-<div class="factory-feature">
-⭐ Premium Quality
-</div>
-
-<div class="factory-feature">
-🎨 100% Customization
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
+<!-- WORKSHOP -->
+<section id="workshop">
+  <div class="wrap shop">
+    <div>
+      <h2 style="margin-bottom:34px">A family workshop, now a brand</h2>
+      <ul class="points">
+        <li><b>Solid wood, not board</b><span>Every door and every piece of furniture is cut from real timber.</span></li>
+        <li><b>Made under one roof</b><span>We build doors and furniture ourselves, so the grain, stain and polish match across the whole home.</span></li>
+        <li><b>Fitted by the people who made it</b><span>Our team delivers and installs, and stays on call after.</span></li>
+      </ul>
+    </div>
+    <div class="grain" role="img" aria-label="Close view of wood grain">Same timber. Same hands. Every room.</div>
+  </div>
 </section>
 
-<!-- RECENT PROJECTS -->
-
-<section class="projects">
-
-<style>
-
-.projects{
-padding:80px 0;
-}
-
-.project-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
-}
-
-.project-card{
-background:white;
-border-radius:15px;
-overflow:hidden;
-box-shadow:0 10px 20px rgba(0,0,0,.08);
-}
-
-.project-card img{
-width:100%;
-height:240px;
-object-fit:cover;
-}
-
-.project-card h4{
-padding:18px;
-text-align:center;
-font-size:20px;
-}
-
-.view-all{
-text-align:center;
-margin-top:35px;
-}
-
-.view-all a{
-background:#D4AF37;
-padding:15px 25px;
-color:white;
-text-decoration:none;
-border-radius:8px;
-font-weight:600;
-}
-
-@media(max-width:900px){
-
-.project-grid{
-grid-template-columns:1fr;
-}
-
-}
-
-</style>
-
-<div class="container">
-
-<h2 class="section-title">
-Recent <span>Projects</span>
-</h2>
-
-<div class="project-grid">
-
-<div class="project-card">
-<img src="kitchen.jpg" alt="">
-<h4>Modular Kitchen</h4>
-</div>
-
-<div class="project-card">
-<img src="bedroom.jpg" alt="">
-<h4>Luxury Bedroom</h4>
-</div>
-
-<div class="project-card">
-<img src="wardrobe.jpg" alt="">
-<h4>Custom Wardrobe</h4>
-</div>
-
-<div class="project-card">
-<img src="tvunit.jpg" alt="">
-<h4>TV Unit Design</h4>
-</div>
-
-<div class="project-card">
-<img src="office.jpg" alt="">
-<h4>Office Interior</h4>
-</div>
-
-<div class="project-card">
-<img src="maindoor.jpg" alt="">
-<h4>Main Door Design</h4>
-</div>
-
-</div>
-
-<div class="view-all">
-
-<a href="#">
-View 1000+ Projects
-</a>
-
-</div>
-
-</div>
-
-  </section><!-- ===================================== -->
-<!-- PART 3 : WHY CHOOSE US + ESTIMATE FORM -->
-<!-- Paste Below Part 2 -->
-<!-- ===================================== -->
-
-<!-- WHY CHOOSE BB ELITE -->
-
-<section class="why-us">
-
-<style>
-
-.why-us{
-padding:90px 0;
-background:#f8f8f8;
-}
-
-.why-grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:20px;
-margin-top:50px;
-}
-
-.why-card{
-background:white;
-padding:30px;
-border-radius:15px;
-text-align:center;
-box-shadow:0 10px 25px rgba(0,0,0,.08);
-transition:.3s;
-}
-
-.why-card:hover{
-transform:translateY(-8px);
-}
-
-.why-card h3{
-color:#D4AF37;
-margin-bottom:10px;
-}
-
-.highlight-box{
-background:#000;
-color:white;
-padding:50px;
-border-radius:20px;
-margin-top:50px;
-text-align:center;
-}
-
-.highlight-box h2{
-font-size:40px;
-margin-bottom:20px;
-}
-
-.highlight-box span{
-color:#D4AF37;
-}
-
-@media(max-width:900px){
-
-.why-grid{
-grid-template-columns:1fr;
-}
-
-.highlight-box{
-padding:30px;
-}
-
-.highlight-box h2{
-font-size:30px;
-}
-
-}
-
-</style>
-
-<div class="container">
-
-<h2 class="section-title">
-Why Choose <span>BB ELITE</span>
-</h2>
-
-<div class="why-grid">
-
-<div class="why-card">
-<h3>🏭 Direct Manufacturer</h3>
-<p>No middlemen. Factory direct pricing.</p>
-</div>
-
-<div class="why-card">
-<h3>🎨 Full Customization</h3>
-<p>Furniture, doors and interiors as per your design.</p>
-</div>
-
-<div class="why-card">
-<h3>⭐ Premium Quality</h3>
-<p>Best materials and expert craftsmanship.</p>
-</div>
-
-<div class="why-card">
-<h3>🚚 Rajasthan Coverage</h3>
-<p>Serving homes and businesses across Rajasthan.</p>
-</div>
-
-</div>
-
-<div class="highlight-box">
-
-<h2>
-Showroom Quality At <span>Factory Prices</span>
-</h2>
-
-<p>
-
-BB ELITE manufactures furniture and doors directly.
-
-Get better quality, complete customization and
-competitive pricing without paying showroom margins.
-
-</p>
-
-</div>
-
-</div>
-
+<!-- PROCESS -->
+<section class="light" id="process">
+  <div class="wrap">
+    <h2 style="margin-bottom:44px">How it works</h2>
+    <ol class="steps">
+      <li><h3>Talk to us</h3><p>Book a free consultation, in person or on a call. Share your rooms and your budget.</p></li>
+      <li><h3>Choose wood and finish</h3><p>See wood samples and stains. Approve sizes and designs before we cut.</p></li>
+      <li><h3>We build it</h3><p>Your doors and furniture are made together in our workshop.</p></li>
+      <li><h3>Delivery and fitting</h3><p>We deliver, hang the doors and place the furniture in your home.</p></li>
+    </ol>
+  </div>
+</section>
+         REVIEWS: add real customer reviews to BB.reviews in the script. Hidden until then. -->
+<section id="reviews" hidden>
+  <div class="wrap">
+    <h2 style="margin-bottom:40px">What our customers say</h2>
+    <div class="reviews" id="review-list"></div>
+  </div>
 </section>
 
-<!-- ESTIMATE FORM -->
-
-<section id="estimate" class="estimate">
-
-<style>
-
-.estimate{
-padding:90px 0;
-}
-
-.estimate-box{
-background:white;
-padding:40px;
-border-radius:20px;
-box-shadow:0 10px 30px rgba(0,0,0,.08);
-max-width:1100px;
-margin:auto;
-}
-
-.estimate-box input,
-.estimate-box select,
-.estimate-box textarea{
-width:100%;
-padding:15px;
-margin-bottom:15px;
-border:1px solid #ddd;
-border-radius:10px;
-font-size:16px;
-}
-
-.form-title{
-margin-top:20px;
-margin-bottom:10px;
-font-weight:700;
-font-size:20px;
-color:#D4AF37;
-}
-
-.checkbox-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:10px;
-margin-bottom:20px;
-}
-
-.checkbox-grid label{
-background:#f5f5f5;
-padding:12px;
-border-radius:8px;
-cursor:pointer;
-}
-
-.submit-btn{
-width:100%;
-background:#D4AF37;
-color:white;
-border:none;
-padding:18px;
-font-size:18px;
-font-weight:600;
-border-radius:10px;
-cursor:pointer;
-}
-
-@media(max-width:900px){
-
-.checkbox-grid{
-grid-template-columns:1fr;
-}
-
-}
-
-</style>
-
-<div class="container">
-
-<h2 class="section-title">
-Get Free <span>Estimate</span>
-</h2>
-
-<div class="estimate-box">
-
-<input type="text" placeholder="Full Name">
-
-<input type="tel" placeholder="Phone Number">
-
-<input type="text" placeholder="City">
-
-<div class="form-title">
-Furniture Requirements
-</div>
-
-<div class="checkbox-grid">
-
-<label><input type="checkbox"> Bed</label>
-<label><input type="checkbox"> Wardrobe</label>
-<label><input type="checkbox"> Sofa</label>
-<label><input type="checkbox"> Dining Table</label>
-<label><input type="checkbox"> TV Unit</label>
-<label><input type="checkbox"> Office Furniture</label>
-<label><input type="checkbox"> Reception Counter</label>
-<label><input type="checkbox"> Custom Furniture</label>
-
-</div>
-
-<div class="form-title">
-Door Requirements
-</div>
-
-<div class="checkbox-grid">
-
-<label><input type="checkbox"> Main Door</label>
-<label><input type="checkbox"> Designer Door</label>
-<label><input type="checkbox"> Wooden Door</label>
-<label><input type="checkbox"> Room Door</label>
-<label><input type="checkbox"> Flush Door</label>
-<label><input type="checkbox"> Premium Entrance Door</label>
-<label><input type="checkbox"> Custom Door</label>
-
-</div>
-
-<div class="form-title">
-Interior Requirements
-</div>
-
-<div class="checkbox-grid">
-
-<label><input type="checkbox"> Modular Kitchen</label>
-<label><input type="checkbox"> Bedroom Interior</label>
-<label><input type="checkbox"> Living Room Interior</label>
-<label><input type="checkbox"> Wardrobe Design</label>
-<label><input type="checkbox"> TV Unit Design</label>
-<label><input type="checkbox"> Office Interior</label>
-<label><input type="checkbox"> Shop Interior</label>
-<label><input type="checkbox"> Commercial Interior</label>
-<label><input type="checkbox"> False Ceiling</label>
-<label><input type="checkbox"> Wall Paneling</label>
-<label><input type="checkbox"> Complete Home Interior</label>
-<label><input type="checkbox"> Custom Interior</label>
-
-</div>
-
-<select>
-
-<option>Select Budget</option>
-
-<option>Under ₹1 Lakh</option>
-<option>₹1 Lakh - ₹2 Lakh</option>
-<option>₹2 Lakh - ₹5 Lakh</option>
-<option>₹5 Lakh - ₹10 Lakh</option>
-<option>₹10 Lakh+</option>
-<option>Custom Budget</option>
-
-</select>
-
-<textarea rows="6"
-placeholder="Describe Your Custom Requirement...
-
-Example:
-Luxury Main Door
-Custom Wardrobes
-Modular Kitchen
-Office Furniture
-Complete Home Interior
-Or Any Custom Requirement">
-</textarea>
-
-<button class="submit-btn">
-Get Free Estimate
-</button>
-
-</div>
-
-</div>
-
+<!-- FAQ -->
+<section class="light" id="faq">
+  <div class="wrap">
+    <h2 style="margin-bottom:34px">Questions people ask</h2>
+    <div class="faq">
+      <details><summary>Which woods do you use?</summary><p>We work in all types of solid wood. Ask us for samples so you can see and feel the grain.</p></details>
+      <details><summary>Can I buy only doors, or only furniture?</summary><p>Yes. Many customers start with one piece. Matched sets are for people who want the whole home to look consistent.</p></details>
+      <details><summary>Can you make a custom size or design?</summary><p>Yes. Send a sketch, a photo or measurements and we will tell you what it takes and what it costs.</p></details>
+      <details><summary>Do you deliver and fit?</summary><p>Yes. We deliver and install doors and furniture. Tell us your city in the form below and we will confirm delivery.</p></details>
+      <details><summary>How do I get an exact price?</summary><p>Our home packages show starting prices. Send the form below and we will confirm the price after we know your rooms, wood and finish.</p></details>
+    </div>
+  </div>
 </section>
 
 <!-- CONTACT -->
-
-<section class="contact">
-
-<style>
-
-.contact{
-padding:90px 0;
-background:#000;
-color:white;
-}
-
-.contact-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
-margin-top:40px;
-}
-
-.contact-card{
-background:#111;
-padding:30px;
-border-radius:15px;
-text-align:center;
-}
-
-.contact-card h3{
-color:#D4AF37;
-margin-bottom:10px;
-}
-
-@media(max-width:900px){
-
-.contact-grid{
-grid-template-columns:1fr;
-}
-
-}
-
-</style>
-
-<div class="container">
-
-<h2 class="section-title" style="color:white;">
-Contact <span>BB ELITE</span>
-</h2>
-
-<div class="contact-grid">
-
-<div class="contact-card">
-<h3>📞 Phone</h3>
-<p>8209142748</p>
-</div>
-
-<div class="contact-card">
-<h3>📧 Email</h3>
-<p>jangiryatharth9@gmail.com</p>
-</div>
-
-<div class="contact-card">
-<h3>📍 Service Area</h3>
-<p>Across Rajasthan</p>
-</div>
-
-</div>
-
-</div>
-
-  </section><!-- ===================================== -->
-<!-- PART 4 : FOOTER + WHATSAPP + ANIMATION -->
-<!-- Paste At End Of Website -->
-<!-- ===================================== -->
-
-<!-- WHATSAPP FLOATING BUTTON -->
-
-<a href="https://wa.me/918209142748"
-class="whatsapp-btn"
-target="_blank">
-
-💬
-
-</a>
-
-<style>
-
-.whatsapp-btn{
-position:fixed;
-right:20px;
-bottom:20px;
-width:65px;
-height:65px;
-background:#25D366;
-border-radius:50%;
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:30px;
-text-decoration:none;
-z-index:999;
-box-shadow:0 10px 25px rgba(0,0,0,.25);
-transition:.3s;
-}
-
-.whatsapp-btn:hover{
-transform:scale(1.1);
-}
-
-/* FOOTER */
-
-.footer{
-background:#000;
-color:white;
-padding:80px 0 30px;
-}
-
-.footer-top{
-display:grid;
-grid-template-columns:2fr 1fr 1fr 1fr;
-gap:40px;
-margin-bottom:50px;
-}
-
-.footer-logo{
-font-size:38px;
-font-weight:800;
-margin-bottom:15px;
-}
-
-.footer-logo span{
-color:#D4AF37;
-}
-
-.footer p{
-color:#bdbdbd;
-line-height:1.8;
-}
-
-.footer h3{
-color:#D4AF37;
-margin-bottom:20px;
-}
-
-.footer ul{
-list-style:none;
-}
-
-.footer ul li{
-margin-bottom:12px;
-}
-
-.footer ul li a{
-text-decoration:none;
-color:#d0d0d0;
-transition:.3s;
-}
-
-.footer ul li a:hover{
-color:#D4AF37;
-}
-
-.footer-bottom{
-border-top:1px solid #222;
-padding-top:25px;
-text-align:center;
-color:#999;
-}
-
-.trust-banner{
-background:linear-gradient(
-135deg,
-#D4AF37,
-#f0c85a
-);
-padding:25px;
-border-radius:15px;
-color:#000;
-font-weight:700;
-margin-top:30px;
-}
-
-.footer-contact{
-background:#111;
-padding:20px;
-border-radius:12px;
-margin-top:20px;
-}
-
-.footer-contact p{
-margin-bottom:8px;
-}
-
-@media(max-width:900px){
-
-.footer-top{
-grid-template-columns:1fr;
-}
-
-.footer{
-text-align:center;
-}
-
-}
-
-</style>
-
-<footer class="footer">
-
-<div class="container">
-
-<div class="footer-top">
-
-<!-- COMPANY -->
-
-<div>
-
-<div class="footer-logo">
-BB <span>ELITE</span>
-</div>
-
-<p>
-
-Premium Furniture,
-Custom Doors &
-Luxury Interior Solutions.
-
-Direct Manufacturer.
-Factory Direct Pricing.
-Complete Customization.
-
-</p>
-
-<div class="trust-banner">
-
-🏭 Direct Manufacturer
-
-⭐ Premium Quality
-
-🎨 Full Customization
-
-💰 Better Than Showroom Pricing
-
-</div>
-
-<div class="footer-contact">
-
-<p>📞 8209142748</p>
-
-<p>📧 jangiryatharth9@gmail.com</p>
-
-<p>📍 Rajasthan, India</p>
-
-</div>
-
-</div>
-
-<!-- SERVICES -->
-
-<div>
-
-<h3>Services</h3>
-
-<ul>
-
-<li><a href="#">Furniture</a></li>
-
-<li><a href="#">Doors</a></li>
-
-<li><a href="#">Modular Kitchen</a></li>
-
-<li><a href="#">Wardrobes</a></li>
-
-<li><a href="#">Office Interior</a></li>
-
-<li><a href="#">Custom Interior</a></li>
-
-</ul>
-
-</div>
-
-<!-- PRODUCTS -->
-
-<div>
-
-<h3>Products</h3>
-
-<ul>
-
-<li><a href="#">Beds</a></li>
-
-<li><a href="#">TV Units</a></li>
-
-<li><a href="#">Dining Tables</a></li>
-
-<li><a href="#">Main Doors</a></li>
-
-<li><a href="#">Designer Doors</a></li>
-
-<li><a href="#">Custom Furniture</a></li>
-
-</ul>
-
-</div>
-
-<!-- QUICK LINKS -->
-
-<div>
-
-<h3>Quick Links</h3>
-
-<ul>
-
-<li><a href="#">Home</a></li>
-
-<li><a href="#">Projects</a></li>
-
-<li><a href="#">About</a></li>
-
-<li><a href="#">Estimate</a></li>
-
-<li><a href="#">Contact</a></li>
-
-</ul>
-
-</div>
-
-</div>
-
-<div class="footer-bottom">
-
-© 2026 BB ELITE Furniture | Interior | Doors
-
-<br><br>
-
-1000+ Projects Completed |
-100+ Happy Clients |
-100+ Years Combined Experience
-
-</div>
-
-</div>
-
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Book a free consultation</h2>
+      <p class="lede" style="margin-top:18px">Tell us what you need. We reply on WhatsApp with next steps.</p>
+      <ul>
+        <li>WhatsApp: <a id="c-wa" href="#">+91 XXXXX XXXXX</a></li>
+        <li>Email: <a id="c-mail" href="#">hello@yourdomain.in</a></li>
+        <li id="c-addr">Workshop address: add yours here</li>
+      </ul>
+    </div>
+    <form id="lead" novalidate>
+      <div class="two">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" required autocomplete="name"></div>
+        <div class="field"><label for="f-phone">Phone number</label><input id="f-phone" type="tel" required autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="two">
+        <div class="field"><label for="f-city">City</label><input id="f-city" required autocomplete="address-level2"></div>
+        <div class="field"><label for="f-int">I am looking for</label>
+          <select id="f-int">
+            <option>Matched doors and furniture</option>
+            <option>Interior doors</option>
+            <option>Furniture</option>
+            <option>Custom piece</option>
+          </select>
+        </div>
+      </div>
+      <div class="field"><label for="f-msg">Anything we should know?</label><textarea id="f-msg"></textarea></div>
+      <button class="btn btn-gold" type="submit">Send on WhatsApp</button>
+      <p id="f-err" role="alert" style="color:#e9b27a;margin-top:12px;font-size:14px" hidden>Please add your name, phone number and city.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo" href="#top">BB ELITE</a>
+        <p>Solid wood furniture, interior doors and matched sets, made in our family workshop in India.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#offerings">What we make</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#finishes">Finishes</a></li>
+          <li><a href="#doors">Door styles</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#packages">Home packages</a></li>
+          <li><a href="#process">How it works</a></li>
+          <li><a href="#faq">Questions</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow us</h4>
+        <ul id="socials"></ul>
+      </div>
+    </div>
+    <div class="fbase">
+      <span>Solid wood doors and furniture. Made in India.</span>
+      <span id="year"></span>
+    </div>
+  </div>
 </footer>
 
-<!-- SCROLL ANIMATION -->
-
-<style>
-
-.reveal{
-opacity:0;
-transform:translateY(40px);
-transition:all .8s ease;
-}
-
-.reveal.active{
-opacity:1;
-transform:translateY(0);
-}
-
-</style>
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.200l-.3-.2-3 .8.8-2.9-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.100-.7.800-.8 1-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200c0 1.300.9 2.500 1 2.700s1.800 2.800 4.400 3.900c1.600.7 2.200.7 3 .6a2.500 2.500 0 0 0 1.600-1.100 2 2 0 0 0 .1-1.100c0-.1-.2-.2-.5-.3z"/></svg>
+  <span>WhatsApp us</span>
+</a>
 
 <script>
+/* ===== EDIT THESE ===== */
+const BB = {
+  whatsapp: "918209142748",
+  phoneDisplay: "+91 82091 42748",
+  email: "jangiryatharth9@gmail.com",
+  address: "Near Canara Bank, Station Road, Sujangarh, Rajasthan",
 
-const reveals=document.querySelectorAll(
-'.expertise-card,.project-card,.why-card,.contact-card'
-);
+  // Add real reviews only. Example: { text: "…", name: "Name, City" }
+  reviews: [],
+  // Add real project photos only. Example: { img: "photos/home1.jpg", title: "3 BHK, Your City" }
+  projects: [],
+  // Your real social links. Leave a link empty ("") to hide it.
+  social: { Instagram: "https://www.instagram.com/the_bb_elite/", Facebook: "", YouTube: "" },
+  // Your own photos. Put the image files in a folder named photos next to this file.
+  // Order: doors, beds, dining sets, wardrobes, TV units, chairs.
+  // If a file is missing, the page keeps the drawing for that tile, so nothing breaks.
+  tilePhotos: ["photos/door.jpg", "photos/bed.jpg", "photos/dining.jpg", "photos/wardrobe.jpg", "photos/tv-unit.jpg", "photos/chair.jpg"],
+  workshopPhoto: "photos/workshop.jpg",
+  // Starting prices in rupees for the estimator and packages.
+  packages: [
+    { name: "2 BHK", from: 400000 },
+    { name: "3 BHK", from: 600000 },
+    { name: "4 BHK", from: 800000 }],
+  woods: ["Sheesham", "Teak", "Mango", "Other wood"],
+  // Finishes shown in the picker. Edit names and colours to match your real stains.
+  finishes: [
+    { name: "Natural teak", color: "#b07a43", note: "Light and warm. Shows the grain clearly." },
+    { name: "Honey oak",    color: "#c48b4c", note: "A golden tone that brightens small rooms." },
+    { name: "Walnut",       color: "#5b3a22", note: "Deep brown. A classic with brass handles." },
+    { name: "Ebony",        color: "#2a1d14", note: "Near black. Bold and formal." }
+  ]
+};
+/* ======================= */
 
-window.addEventListener('scroll',()=>{
+const $ = id => document.getElementById(id);
 
-reveals.forEach(card=>{
+/* nav */
+const menu = $("menu"), links = $("links");
+menu.addEventListener("click", () => {
+  const open = links.classList.toggle("open");
+  menu.setAttribute("aria-expanded", open);
+});
+links.addEventListener("click", e => { if (e.target.tagName === "A") { links.classList.remove("open"); menu.setAttribute("aria-expanded", false); } });
 
-const top=card.getBoundingClientRect().top;
+/* package buttons -> prefill the form */
+document.querySelectorAll("[data-pack]").forEach(a => a.addEventListener("click", () => {
+  $("f-int").value = "Matched doors and furniture";
+  $("f-msg").value = "I would like a quote for a " + a.dataset.pack + " home package.";
+}));
 
-if(top<window.innerHeight-100){
-
-card.classList.add('active');
-
+/* your own photos: used only if the file exists */
+document.querySelectorAll(".tile").forEach((t, i) => {
+  const u = BB.tilePhotos[i];
+  if (!u) return;
+  const im = new Image();
+  im.onload = () => { t.style.setProperty("--img", "url('" + u + "')"); t.classList.add("has-img"); };
+  im.src = u;
+});
+if (BB.workshopPhoto) {
+  const im = new Image();
+  im.onload = () => {
+    document.querySelector(".grain").style.background =
+      "linear-gradient(180deg,rgba(21,17,13,0),rgba(21,17,13,.55)),url('" + BB.workshopPhoto + "') center/cover";
+  };
+  im.src = BB.workshopPhoto;
 }
 
+/* price estimator */
+const inr = n => "₹" + n.toLocaleString("en-IN");
+BB.packages.forEach((p, i) => $("e-home").add(new Option(p.name, i)));
+BB.woods.forEach(w => $("e-wood").add(new Option(w, w)));
+BB.finishes.forEach(f => $("e-fin").add(new Option(f.name, f.name)));
+function est() {
+  const p = BB.packages[$("e-home").value];
+  $("e-price").textContent = inr(p.from) + " and above";
+  const msg = "Hello BB ELITE, I would like a quote for a " + p.name + " home package.\nWood: " + $("e-wood").value + "\nFinish: " + $("e-fin").value;
+  $("e-cta").href = "https://wa.me/" + BB.whatsapp + "?text=" + encodeURIComponent(msg);
+}
+["e-home", "e-wood", "e-fin"].forEach(id => $(id).addEventListener("input", est));
+est();
+
+/* contact details */
+$("c-wa").href = "https://wa.me/" + BB.whatsapp; $("c-wa").textContent = BB.phoneDisplay;
+$("c-mail").href = "mailto:" + BB.email; $("c-mail").textContent = BB.email;
+$("c-addr").textContent = BB.address;
+
+/* lead form -> WhatsApp */
+$("lead").addEventListener("submit", e => {
+  e.preventDefault();
+  const name = $("f-name").value.trim(), phone = $("f-phone").value.trim(), city = $("f-city").value.trim();
+  if (!name || !phone || !city) { $("f-err").hidden = false; return; }
+  $("f-err").hidden = true;
+  const msg = [
+    "Hello BB ELITE, I would like a free consultation.",
+    "Name: " + name, "Phone: " + phone, "City: " + city,
+    "Looking for: " + $("f-int").value,
+    $("f-msg").value.trim() ? "Note: " + $("f-msg").value.trim() : ""
+  ].filter(Boolean).join("\n");
+  window.open("https://wa.me/" + BB.whatsapp + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
 });
 
+/* reviews: shown only if you add real ones */
+if (BB.reviews.length) {
+  $("review-list").innerHTML = BB.reviews.map(r =>
+    `<figure class="review"><p></p><small></small></figure>`).join("");
+  [...$("review-list").children].forEach((el, i) => {
+    el.querySelector("p").textContent = "“" + BB.reviews[i].text + "”";
+    el.querySelector("small").textContent = BB.reviews[i].name;
+  });
+  $("reviews").hidden = false;
+}
+
+/* finish picker: door and furniture change together */
+const scene = $("scene");
+function pickFinish(i) {
+  const f = BB.finishes[i];
+  scene.style.setProperty("--wood", f.color);
+  $("fin-name").textContent = f.name;
+  $("fin-desc").textContent = f.note;
+  [...$("swatches").children].forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+  $("fin-cta").dataset.finish = f.name;
+}
+BB.finishes.forEach((f, i) => {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "sw";
+  b.innerHTML = '<i></i><span></span>';
+  b.firstChild.style.setProperty("--c", f.color);
+  b.lastChild.textContent = f.name;
+  b.addEventListener("click", () => pickFinish(i));
+  $("swatches").appendChild(b);
+});
+pickFinish(0);
+$("fin-cta").addEventListener("click", e => {
+  $("f-int").value = "Matched doors and furniture";
+  $("f-msg").value = "I like the " + e.currentTarget.dataset.finish + " finish for my doors and furniture.";
 });
 
+/* door styles -> prefill the form */
+document.querySelectorAll(".style").forEach(a => a.addEventListener("click", () => {
+  $("f-int").value = "Interior doors";
+  $("f-msg").value = "I am interested in the "projects: shown only if you add real photos */
+if (BB.projects.length) {
+  BB.projects.forEach(p => {
+    const fig = document.createElement("figure");
+    const img = document.createElement("img");
+    img.src = p.img; img.alt = p.title; img.loading = "lazy";
+    const cap = document.createElement("figcaption");
+    cap.textContent = p.title;
+    fig.append(img, cap);
+    $("proj-list").appendChild(fig);
+  });
+  $("projects").hidden = false;
+}
+
+/* floating WhatsApp + social links */
+$("fab").href = "https://wa.me/" + BB.whatsapp + "?text=" + encodeURIComponent("Hello BB ELITE, I would like to know more.");
+Object.entries(BB.social).forEach(([label, url]) => {
+  if (!url) return;
+  const li = document.createElement("li"), a = document.createElement("a");
+  a.href = url; a.textContent = label; a.target = "_blank"; a.rel = "noopener";
+  li.appendChild(a); $("socials").appendChild(li);
+});
+if (!$("socials").children.length) $("socials").closest("div").hidden = true;
+
+$("year").textContent = "© " + new Date().getFullYear() + " BB ELITE";
 </script>
-
-</body>
-                          </html>
